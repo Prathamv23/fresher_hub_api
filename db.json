@@ -131,6 +131,17 @@
       ],
       "image": "",
       "id": 12
+    },
+    {
+      "name": "vishal",
+      "track": "Node",
+      "skills": [
+        "Html",
+        "css",
+        "javascript"
+      ],
+      "image": "",
+      "id": 13
     }
   ],
   "leaves": [
