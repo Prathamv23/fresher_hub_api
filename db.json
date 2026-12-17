@@ -422,6 +422,13 @@
       "time": "18:10",
       "place": "cloudus",
       "id": 11
+    },
+    {
+      "name": "kite festival",
+      "date": "2026-12-12",
+      "time": "18:10",
+      "place": "ar mall",
+      "id": 12
     }
   ],
   "resources": [
