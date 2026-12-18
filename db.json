@@ -1,5 +1,12 @@
 {
-  "notices": [],
+  "notices": [
+    {
+      "title": "Diwali holidays",
+      "message": "1 week diwali holiday",
+      "date": "Fri Dec 18 2026",
+      "id": 1
+    }
+  ],
   "team": [
     {
       "name": "Thiya patel",
